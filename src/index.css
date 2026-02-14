@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+
+html {
+  @apply scroll-smooth;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  @apply min-h-screen antialiased font-sans;
+  margin: 0;
+}
+
+#root {
+  @apply min-h-screen;
+}
+
+/* 8px grid alignment helper */
+.gap-grid {
+  gap: 8px;
+}
+
+.gap-grid-lg {
+  gap: 16px;
+}
+
+.gap-grid-xl {
+  gap: 24px;
+}
+
+.gap-grid-2xl {
+  gap: 32px;
+}
